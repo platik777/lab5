@@ -5,4 +5,5 @@ ADD ./ /usr/share/mongection
 RUN apt-get update && \
     npm install
 
+USER non-root
 CMD node src/app.js
