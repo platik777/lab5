@@ -45,7 +45,7 @@ server.post("/login", async (request, response) => {
 
         if(user.length == 0) { response.send('Bad Credentials'); }
 
-        response.send("<h1>Hello, Welcome Again!</h1><h3>" + user + "</h3>");
+        response.send("<h1>Hello</h1><h3>" + he.escape(user) + "</h3>");
     }
    
     catch(error) { throw error; }
@@ -67,7 +67,7 @@ server.post("/register", async (request, response) => {
 
             if(!user) { response.send('User Already Exists'); }
 
-            response.send("<h1>Welcome to Mongection System</h1><h3>" + user.email + "</h3>");
+            response.send("<h1>Welcome</h1><h3>" + he.escape(user.email) + "</h3>");
         }
         
     }
